@@ -52,7 +52,7 @@ export const events: WeekItem[] = [
   //   { date: "2023-00-00 19:00+08:00", type: "", title: "", rec: "", },
   // ] },
 
-  { year: 2026, week: 49, bilibili_url: "1276835472961699859" events: [
+  { year: 2026, week: 49, bilibili_url: "1276835472961699859", events: [
     { date: "2026-11-30 20:00+08:00", type: "rest", title: "", },
     { date: "2026-12-01 20:00+08:00", type: "game", title: "深空当铺", },
     { date: "2026-12-02 20:00+08:00", type: "rest", title: "", },
