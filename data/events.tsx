@@ -59,7 +59,7 @@ export const events: WeekItem[] = [
     { date: "2026-12-17 20:00+08:00", type: "game", title: "芙娅之魂", },
     { date: "2026-12-18 20:00+08:00", type: "watch", title: "素晴", },
     { date: "2026-12-19 19:00+08:00", type: "sub", title: "梦境之花（续）", },
-    { date: "2026-12-20 19:00+08:00", type: "watch", title: "历央民", },
+    { date: "2026-12-20 19:00+08:00", type: "watch", title: "历史民", },
   ] },
 
   { year: 2026, week: 50, bilibili_url: "1279394848258916354", events: [
