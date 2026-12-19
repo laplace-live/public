@@ -52,7 +52,7 @@ export const events: WeekItem[] = [
   //   { date: "2023-00-00 19:00+08:00", type: "", title: "", rec: "", },
   // ] },
 
-  { year: 2026, week: 51, bilibili_url: "https://www.bilibili.com/opus/1281999234866872327?spm_id_from=333.1387.0.0", events: [
+  { year: 2026, week: 51, bilibili_url: "https://www.bilibili.com/opus/1281999234866872327", events: [
     { date: "2026-12-14 20:00+08:00", type: "rest", title: "", },
     { date: "2026-12-15 20:00+08:00", type: "game", title: "酒诡女神", },
     { date: "2026-12-16 20:00+08:00", type: "rest", title: "", },
