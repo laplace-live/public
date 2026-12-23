@@ -52,6 +52,16 @@ export const events: WeekItem[] = [
   //   { date: "2023-00-00 19:00+08:00", type: "", title: "", rec: "", },
   // ] },
 
+  { year: 2026, week: 52, bilibili_url: "1285002014007230469", events: [
+    { date: "2026-12-21 20:00+08:00", type: "rest", title: "", },
+    { date: "2026-12-22 20:00+08:00", type: "rest", title: "", },
+    { date: "2026-12-23 20:00+08:00", type: "radio", title: "电台时间", },
+    { date: "2026-12-24 20:00+08:00", type: "game", title: "魔夜", },
+    { date: "2026-12-25 20:00+08:00", type: "watch", title: "看会儿O.O", },
+    { date: "2026-12-26 19:00+08:00", type: "game", title: "素晴!", },
+    { date: "2026-12-27 19:00+08:00", type: "fitness", title: "健身环", },
+  ] },
+
   { year: 2026, week: 51, bilibili_url: "1281999234866872327", events: [
     { date: "2026-12-14 20:00+08:00", type: "rest", title: "", },
     { date: "2026-12-15 20:00+08:00", type: "game", title: "酒诡女神", },
