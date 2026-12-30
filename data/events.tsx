@@ -58,7 +58,7 @@ export const events: WeekItem[] = [
     { date: "2026-12-23 20:00+08:00", type: "radio", title: "电台时间", },
     { date: "2026-12-24 20:00+08:00", type: "game", title: "魔夜", },
     { date: "2026-12-25 20:00+08:00", type: "watch", title: "看会儿O.O", },
-    { date: "2026-12-26 19:00+08:00", type: "game", title: "素晴!", },
+    { date: "2026-12-26 19:00+08:00", type: "watch", title: "素晴!", },
     { date: "2026-12-27 19:00+08:00", type: "fitness", title: "健身环", },
   ] },
 
